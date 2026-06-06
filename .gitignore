@@ -1,0 +1,44 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+stitch_screens/
+
+# Local env files (protect credentials)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Next.js build output
+.next/
+out/
+
+# NestJS build output
+dist/
+tsconfig.tsbuildinfo
+
+# Test and coverage
+coverage/
+.nyc_output
+
+# Debug and system logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# IDE & Editor configs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS metadata
+.DS_Store
+Thumbs.db

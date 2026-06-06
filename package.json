@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev:backend": "pnpm --filter backend start:dev",
+    "dev": "pnpm --parallel dev",
+    "build": "pnpm -r build",
+    "start:backend": "pnpm --filter backend start:prod"
+  }
+}
